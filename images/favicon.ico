@@ -1,0 +1,13 @@
+Para agregar un favicon personalizado a la página web:
+
+1. Crea un archivo de imagen (preferiblemente .ico, .png o .svg) con el logo de La Peluchería de Mateo
+2. Nombra el archivo como "favicon.ico"
+3. Colócalo en la raíz del proyecto (misma carpeta que index.html)
+4. El HTML ya está configurado para usar el favicon automáticamente
+
+Alternativamente, puedes:
+- Usar un emoji de peluche como favicon
+- Crear un favicon personalizado con herramientas online
+- Usar un generador de favicons como favicon.io
+
+El favicon aparecerá en la pestaña del navegador y en los marcadores.

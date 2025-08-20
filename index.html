@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Peluchería de Mateo - Los Mejores Peluches</title>
+    <meta name="description" content="Descubre los mejores peluches en La Peluchería de Mateo. Peluches suaves, divertidos y de alta calidad para todas las edades.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                                 <div class="nav-logo">
+                     <img src="images/pelucheria.jpg" alt="La Peluchería de Mateo" class="logo-img">
+                     <h2>La Peluchería de Mateo</h2>
+                 </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#inicio" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#productos" class="nav-link">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#nosotros" class="nav-link">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contacto" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenidos a La Peluchería de Mateo</h1>
+                <p class="hero-subtitle">Descubre los peluches más suaves, divertidos y adorables para todas las edades</p>
+                <div class="hero-buttons">
+                    <a href="#productos" class="btn btn-primary">Ver Productos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-peluche">🧸</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Peluches</h2>
+            <p class="section-subtitle">Elige tu compañero perfecto</p>
+            
+            <div class="productos-grid">
+                <div class="producto-card clickeable" data-categoria="osos" data-nombre="Osos de Peluche">
+                    <div class="producto-imagen">🐻</div>
+                    <h3>Osos de Peluche</h3>
+                    <p>Osos suaves y abrazables en diferentes tamaños y colores</p>
+                    <span class="precio">Desde $25.000</span>
+                    <button class="producto-card-btn" onclick="openModal('osos', 'Osos de Peluche')">Ver más modelos</button>
+                </div>
+                
+                <div class="producto-card clickeable" data-categoria="conejos" data-nombre="Conejitos">
+                    <div class="producto-imagen">🐰</div>
+                    <h3>Conejitos</h3>
+                    <p>Adorables conejitos con orejas suaves y caras tiernas</p>
+                    <span class="precio">Desde $20.000</span>
+                    <button class="producto-card-btn" onclick="openModal('conejos', 'Conejitos')">Ver más modelos</button>
+                </div>
+                
+                <div class="producto-card clickeable" data-categoria="perros" data-nombre="Perritos">
+                    <div class="producto-imagen">🐶</div>
+                    <h3>Perritos</h3>
+                    <p>Perritos peludos que serán tu mejor amigo</p>
+                    <span class="precio">Desde $22.000</span>
+                    <button class="producto-card-btn" onclick="openModal('perros', 'Perritos')">Ver más modelos</button>
+                </div>
+                
+                <div class="producto-card clickeable" data-categoria="gatos" data-nombre="Gatitos">
+                    <div class="producto-imagen">🐱</div>
+                    <h3>Gatitos</h3>
+                    <p>Gatitos tiernos y juguetones para toda la familia</p>
+                    <span class="precio">Desde $18.000</span>
+                    <button class="producto-card-btn" onclick="openModal('gatos', 'Gatitos')">Ver más modelos</button>
+                </div>
+                
+                <div class="producto-card clickeable" data-categoria="unicornios" data-nombre="Unicornios">
+                    <div class="producto-imagen">🦄</div>
+                    <h3>Unicornios</h3>
+                    <p>Mágicos unicornios con colores brillantes y suaves</p>
+                    <span class="precio">Desde $30.000</span>
+                    <button class="producto-card-btn" onclick="openModal('unicornios', 'Unicornios')">Ver más modelos</button>
+                </div>
+                
+                <div class="producto-card clickeable" data-categoria="pandas" data-nombre="Pandas">
+                    <div class="producto-imagen">🐼</div>
+                    <h3>Pandas</h3>
+                    <p>Pandas adorables con su característico blanco y negro</p>
+                    <span class="precio">Desde $28.000</span>
+                    <button class="producto-card-btn" onclick="openModal('pandas', 'Pandas')">Ver más modelos</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h2 class="section-title">Sobre La Peluchería de Mateo</h2>
+                    <p>Somos una tienda especializada en peluches de la más alta calidad. Nuestros productos están diseñados para brindar alegría, compañía y momentos especiales a niños y adultos por igual.</p>
+                    
+                    <div class="caracteristicas">
+                        <div class="caracteristica">
+                            <i class="fas fa-heart"></i>
+                            <h4>Hechos con Amor</h4>
+                            <p>Cada peluche está seleccionado con cuidado y amor</p>
+                        </div>
+                        
+                        <div class="caracteristica">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Calidad Garantizada</h4>
+                            <p>Materiales suaves y seguros para todas las edades</p>
+                        </div>
+                        
+                        <div class="caracteristica">
+                            <i class="fas fa-shipping-fast"></i>
+                            <h4>Envío Rápido</h4>
+                            <p>Entrega rápida y segura a toda Colombia</p>
+                        </div>
+                    </div>
+                </div>
+                
+                                 <div class="nosotros-imagen">
+                     <div class="imagen-container">
+                         <img src="images/pelucheria.jpg" alt="La Peluchería de Mateo" class="peluche-logo">
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Redes Sociales Section -->
+    <section class="redes-sociales">
+        <div class="container">
+            <h2 class="section-title">Síguenos en Redes Sociales</h2>
+            <p class="section-subtitle">Mantente al día con nuestros nuevos productos y ofertas</p>
+            
+            <div class="redes-grid">
+                <a href="https://www.instagram.com/lapelucheriademateo/" target="_blank" class="red-social-card instagram">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@lapelucheriademateo</p>
+                </a>
+                
+                <a href="https://www.tiktok.com/@lapelucheriademateo" target="_blank" class="red-social-card tiktok">
+                    <i class="fab fa-tiktok"></i>
+                    <h3>TikTok</h3>
+                    <p>@lapelucheriademateo</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <h2 class="contacto-title">Contáctanos</h2>
+                    <p class="contacto-subtitle">¿Tienes alguna pregunta? ¡Escríbenos!</p>
+                    
+                    <div class="contacto-item">
+                        <a href="https://wa.me/573207739440?text=Hola,%20me%20interesan%20sus%20peluches%20de%20La%20Peluchería%20de%20Mateo" target="_blank" class="contacto-link">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>320 7739440</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <a href="mailto:lapelucheriademateo@gmail.com?subject=Consulta%20sobre%20peluches&body=Hola,%20me%20interesan%20sus%20productos%20de%20La%20Peluchería%20de%20Mateo" class="contacto-link">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>lapelucheriademateo@gmail.com</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Cl.+47+%2345-9%2C+Villa+Paula%2C+Itagüi%2C+Antioquia%2C+Colombia" target="_blank" class="contacto-link">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Cl. 47 #45-9, Villa Paula, Itagüi, Antioquia</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contacto-form-container">
+                    <form class="contacto-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Tu teléfono">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                                         <div class="footer-logo">
+                         <img src="images/pelucheria.jpg" alt="La Peluchería de Mateo" class="footer-logo-img">
+                         <h3>La Peluchería de Mateo</h3>
+                     </div>
+                    <p>Los mejores peluches para hacer tu vida más feliz</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/lapelucheriademateo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@lapelucheriademateo" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Peluchería de Mateo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Productos -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle" class="modal-title">Osos de Peluche</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="modalProductsGrid" class="modal-products-grid">
+                    <!-- Los productos se cargarán dinámicamente aquí -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+         <script src="js/script.js"></script>
+</body>
+</html>
