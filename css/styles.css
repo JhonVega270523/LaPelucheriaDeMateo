@@ -687,23 +687,65 @@ section {
         padding: 1.5rem 0;
     }
     
+    /* 1. Separar títulos de secciones del header */
+    .section-title {
+        font-size: 2rem;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+    }
+    
     .hero {
         min-height: 80vh;
         padding: 80px 0 40px 0;
     }
     
+    /* 2. Mostrar 2 tarjetas por línea en productos */
+    .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
     .producto-card {
         height: 380px;
         padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    
+    /* 1. Corregir botones truncados - hacer como los modales */
+    .producto-card-btn {
+        margin-top: auto;
+        min-height: 3rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        padding: 0.8rem 1rem;
+        position: relative;
+        bottom: 0;
+        width: 100%;
     }
     
     .producto-card h3 {
         font-size: 1.3rem;
         min-height: 2.2rem;
+        margin-bottom: 0.5rem;
     }
     
     .producto-card p {
         font-size: 0.95rem;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .precio {
+        margin-bottom: 0.5rem;
+        flex-shrink: 0;
     }
     
     .nav-logo .logo-img {
@@ -760,6 +802,39 @@ section {
         gap: 2rem;
     }
     
+    /* 2. Pegar más el logo al texto en nosotros */
+    .nosotros-content {
+        gap: 1rem;
+    }
+    
+    .nosotros-imagen {
+        margin-top: -1rem;
+    }
+    
+    /* 3. Pegar más los items de características */
+    .caracteristicas {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+        align-items: start;
+    }
+    
+    .caracteristica {
+        padding: 0.5rem;
+        height: auto;
+    }
+    
+    .caracteristica h4 {
+        font-size: 1rem;
+        min-height: 2.2rem;
+        max-height: 2.2rem;
+    }
+    
+    .caracteristica p {
+        font-size: 0.85rem;
+        min-height: 3.5rem;
+        max-height: 3.5rem;
+    }
+    
     .contacto-content {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -782,6 +857,30 @@ section {
         padding: 1.2rem;
     }
     
+    /* 3. Dejar contenido de contacto justificado a la izquierda */
+    .contacto-info {
+        text-align: left;
+    }
+    
+    .contacto-title {
+        text-align: center;
+    }
+    
+    .contacto-subtitle {
+        text-align: center;
+    }
+    
+    .contacto-form-container {
+        text-align: center;
+    }
+    
+    .contacto-form .btn {
+        margin: 0 auto;
+        display: block;
+        width: 100%;
+        max-width: 200px;
+    }
+    
     .contacto-form-container {
         padding: 1.5rem;
     }
@@ -798,39 +897,51 @@ section {
         min-height: 20px;
     }
     
-    .productos-grid {
-        grid-template-columns: 1fr;
+    /* 4. Hacer más pequeña la sección de redes sociales */
+    .redes-sociales {
+        padding: 1rem 0;
+    }
+    
+    .redes-sociales .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .redes-sociales .section-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
     }
     
     .redes-grid {
-        grid-template-columns: 1fr;
-    }
-    
-    .section-title {
-        font-size: 2rem;
-    }
-    
-    .caracteristicas {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
-        align-items: start;
+        margin-top: 1.5rem;
     }
     
-    .caracteristica {
-        padding: 0.8rem;
-        height: auto;
+    .red-social-card {
+        padding: 1rem;
     }
     
-    .caracteristica h4 {
-        font-size: 1rem;
-        min-height: 2.2rem;
-        max-height: 2.2rem;
+    .red-social-card i {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
     }
     
-    .caracteristica p {
-        font-size: 0.85rem;
-        min-height: 3.5rem;
-        max-height: 3.5rem;
+    .red-social-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .red-social-card p {
+        font-size: 0.8rem;
+    }
+    
+    /* 5. Centrar elementos en contacto */
+    .contacto-form .btn {
+        margin: 0 auto;
+        display: block;
+        width: 100%;
+        max-width: 200px;
     }
 }
 
@@ -839,14 +950,44 @@ section {
         padding: 1rem 0;
     }
     
+    /* 1. Separar títulos de secciones del header */
+    .section-title {
+        font-size: 1.8rem;
+        margin-top: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+    
     .hero {
         min-height: 75vh;
         padding: 70px 0 30px 0;
     }
     
+    /* 2. Mantener 2 tarjetas por línea en productos */
+    .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem;
+    }
+    
     .producto-card {
         height: 360px;
         padding: 1.2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    
+    /* 1. Corregir botones truncados - hacer como los modales */
+    .producto-card-btn {
+        min-height: 2.8rem;
+        font-size: 0.85rem;
+        padding: 0.7rem 0.8rem;
+        margin-top: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        bottom: 0;
+        width: 100%;
     }
     
     .producto-card h3 {
@@ -856,6 +997,12 @@ section {
     
     .producto-card p {
         font-size: 0.9rem;
+        min-height: 2.5rem;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.4rem;
     }
     
     .producto-imagen {
@@ -931,6 +1078,79 @@ section {
     .peluche-logo {
         width: 150px;
         height: 150px;
+    }
+    
+    /* 2. Pegar aún más el logo al texto en nosotros */
+    .nosotros-content {
+        gap: 0.5rem;
+    }
+    
+    .nosotros-imagen {
+        margin-top: -1.5rem;
+    }
+    
+    /* 3. Pegar aún más los items de características */
+    .caracteristicas {
+        gap: 0.3rem;
+    }
+    
+    .caracteristica {
+        padding: 0.3rem;
+    }
+    
+    .caracteristica h4 {
+        font-size: 0.9rem;
+        min-height: 2rem;
+        max-height: 2rem;
+    }
+    
+    .caracteristica p {
+        font-size: 0.8rem;
+        min-height: 3rem;
+        max-height: 3rem;
+    }
+    
+    /* 4. Hacer aún más pequeña la sección de redes sociales */
+    .redes-sociales {
+        padding: 0.8rem 0;
+    }
+    
+    .redes-sociales .section-title {
+        font-size: 1.3rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .redes-sociales .section-subtitle {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+    
+    .redes-grid {
+        gap: 0.8rem;
+        margin-top: 1rem;
+    }
+    
+    .red-social-card {
+        padding: 0.8rem;
+    }
+    
+    .red-social-card i {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .red-social-card h3 {
+        font-size: 1rem;
+        margin-bottom: 0.2rem;
+    }
+    
+    .red-social-card p {
+        font-size: 0.7rem;
+    }
+    
+    /* 5. Mantener centrado en contacto */
+    .contacto-form .btn {
+        max-width: 180px;
     }
 }
 
@@ -1221,7 +1441,7 @@ section {
     100% { background-position: 200% 0; }
 }
 
-/* Modal Responsive */
+/* Modal Responsive - Mostrar 2 tarjetas por línea en móvil */
 @media (max-width: 768px) {
     .modal-content {
         width: 95%;
@@ -1241,9 +1461,10 @@ section {
         padding: 1.5rem;
     }
     
+    /* 2. Mostrar 2 tarjetas por línea en modales */
     .modal-products-grid {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
     }
     
     .modal-product-card {
@@ -1291,5 +1512,41 @@ section {
     
     .modal-body {
         padding: 1rem;
+    }
+    
+    /* Mantener 2 tarjetas por línea en modales para pantallas muy pequeñas */
+    .modal-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem;
+    }
+    
+    .modal-product-card {
+        height: 340px;
+        padding: 1rem;
+    }
+    
+    .modal-product-card h4 {
+        font-size: 1rem;
+        min-height: 2.2rem;
+    }
+    
+    .modal-product-card p {
+        font-size: 0.8rem;
+        min-height: 3rem;
+    }
+    
+    .modal-product-imagen {
+        min-height: 3rem;
+        font-size: 2.5rem;
+    }
+    
+    .modal-product-precio {
+        min-height: 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .modal-product-btn {
+        min-height: 2.5rem;
+        font-size: 0.9rem;
     }
 }
